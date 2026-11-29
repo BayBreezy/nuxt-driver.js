@@ -1,6 +1,26 @@
 # Changelog
 
 
+## v0.1.4
+
+[compare changes](https://github.com/BayBreezy/nuxt-driver.js/compare/v0.1.3...v0.1.4)
+
+### 🩹 Fixes
+
+- **docs:** Let the service worker install on the SSR deploy build ([615dab7](https://github.com/BayBreezy/nuxt-driver.js/commit/615dab7))
+
+### 🏡 Chore
+
+- Add overrides for mdast-util-to-markdown in package.json ([61e4f0f](https://github.com/BayBreezy/nuxt-driver.js/commit/61e4f0f))
+- Update lock files ([7d1d6f1](https://github.com/BayBreezy/nuxt-driver.js/commit/7d1d6f1))
+- Add steps to install and prepare documentation dependencies in CI ([27bc37b](https://github.com/BayBreezy/nuxt-driver.js/commit/27bc37b))
+- Update CI workflow to remove docs dependencies and adjust tsconfig path ([d1f458b](https://github.com/BayBreezy/nuxt-driver.js/commit/d1f458b))
+- **docs:** Update dependencies ([c5a3b56](https://github.com/BayBreezy/nuxt-driver.js/commit/c5a3b56))
+
+### ❤️ Contributors
+
+- Behon Baker ([@BayBreezy](https://github.com/BayBreezy))
+
 ## v0.1.3
 
 [compare changes](https://github.com/BayBreezy/nuxt-driver.js/compare/v0.1.2...v0.1.3)
