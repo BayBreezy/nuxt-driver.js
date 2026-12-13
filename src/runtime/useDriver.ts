@@ -11,10 +11,13 @@ export interface UseDriverOptions {
 }
 
 export interface UseDriverReturn {
-  /** Start the tour. Auto-marks as played when driver is destroyed. Respects autoSkip. */
-  start: (config: Config) => void;
+  /**
+   * Start the tour. Auto-marks as played when driver is destroyed. Respects autoSkip. Returns the
+   * running driver, or `undefined` on the server or when the tour was skipped.
+   */
+  start: (config: Config) => Driver | undefined;
   /** Clear the played flag from storage, then start the tour unconditionally. */
-  restart: (config: Config) => void;
+  restart: (config: Config) => Driver | undefined;
   /** Returns true if this tour has been marked as played in localStorage. */
   isPlayed: () => boolean;
   /** Manually write the played flag to localStorage. */
@@ -46,7 +49,7 @@ export function useDriver(name: string, options: UseDriverOptions = {}): UseDriv
     localStorage.removeItem(storageKey);
   }
 
-  function start(config: Config): void {
+  function start(config: Config): Driver | undefined {
     if (!import.meta.client) return;
     if (options.autoSkip && isPlayed()) return;
 
@@ -59,11 +62,12 @@ export function useDriver(name: string, options: UseDriverOptions = {}): UseDriv
       },
     });
     instance.drive();
+    return instance;
   }
 
-  function restart(config: Config): void {
+  function restart(config: Config): Driver | undefined {
     clear();
-    start(config);
+    return start(config);
   }
 
   return { start, restart, isPlayed, markPlayed, clear, driver: createDriver };
