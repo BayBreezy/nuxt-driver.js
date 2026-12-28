@@ -54,6 +54,7 @@ describe("useDriver", () => {
   beforeEach(() => {
     localStorageMock.clear();
     mockDrive.mockClear();
+    mockDestroy.mockClear();
     capturedOnDestroyed = undefined;
   });
 
@@ -101,6 +102,19 @@ describe("useDriver", () => {
       expect(mockDrive).toHaveBeenCalledOnce();
     });
 
+    it("returns the running driver so the caller can close it", () => {
+      const { start } = useDriver("features");
+      const instance = start({ steps: [] });
+      instance?.destroy();
+      expect(mockDestroy).toHaveBeenCalledOnce();
+    });
+
+    it("returns nothing when the tour is skipped", () => {
+      const { start, markPlayed } = useDriver("features", { autoSkip: true });
+      markPlayed();
+      expect(start({ steps: [] })).toBeUndefined();
+    });
+
     it("auto-marks played via the onDestroyed hook", () => {
       const { start, isPlayed } = useDriver("features");
       start({ steps: [] });
@@ -134,7 +148,7 @@ describe("useDriver", () => {
     it("clears the played flag and calls driver.drive()", () => {
       const { restart, markPlayed, isPlayed } = useDriver("features");
       markPlayed();
-      restart({ steps: [] });
+      expect(restart({ steps: [] })).toBeDefined();
       expect(isPlayed()).toBe(false);
       expect(mockDrive).toHaveBeenCalledOnce();
     });
