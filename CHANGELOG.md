@@ -1,6 +1,27 @@
 # Changelog
 
 
+## v0.1.5
+
+[compare changes](https://github.com/BayBreezy/nuxt-driver.js/compare/v0.1.4...v0.1.5)
+
+### 🚀 Enhancements
+
+- Return the driver instance from start() and restart() ([7d0f38d](https://github.com/BayBreezy/nuxt-driver.js/commit/7d0f38d))
+
+### 🏡 Chore
+
+- **docs:** Update dependencies ([158c139](https://github.com/BayBreezy/nuxt-driver.js/commit/158c139))
+
+### 🤖 CI
+
+- Publish from tags with trusted publishing and fix Dependabot for Bun ([8883a01](https://github.com/BayBreezy/nuxt-driver.js/commit/8883a01))
+- Keep the Rollup binary on Rollup's major ([90e1b38](https://github.com/BayBreezy/nuxt-driver.js/commit/90e1b38))
+
+### ❤️ Contributors
+
+- Behon Baker ([@BayBreezy](https://github.com/BayBreezy))
+
 ## v0.1.4
 
 [compare changes](https://github.com/BayBreezy/nuxt-driver.js/compare/v0.1.3...v0.1.4)
