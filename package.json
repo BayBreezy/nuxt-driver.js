@@ -68,7 +68,7 @@
     "@nuxt/module-builder": "^1.0.4",
     "@nuxt/schema": "^4.7.1",
     "@nuxt/test-utils": "^4.5.0",
-    "@rollup/rollup-linux-x64-gnu": "^4.71.1",
+    "@rollup/rollup-linux-x64-gnu": "^5.2.1",
     "@types/node": "^26.6.12",
     "changelogen": "^0.6.2",
     "eslint": "^10.17.0",
