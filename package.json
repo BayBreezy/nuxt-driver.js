@@ -55,31 +55,31 @@
     "test:watch": "vitest watch"
   },
   "dependencies": {
-    "@nuxt/kit": "^4.7.0",
+    "@nuxt/kit": "^4.7.1",
     "driver.js": "^1.14.0"
   },
   "devDependencies": {
-    "@antfu/ni": "^30.6.0",
+    "@antfu/ni": "^30.7.0",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "@nuxt/devtools": "^4.2.2",
+    "@nuxt/devtools": "^4.4.0",
     "@nuxt/eslint-config": "^1.17.0",
-    "@nuxt/icon": "^2.6.3",
+    "@nuxt/icon": "^2.6.5",
     "@nuxt/module-builder": "^1.0.4",
-    "@nuxt/schema": "^4.7.0",
-    "@nuxt/test-utils": "^4.4.0",
-    "@rollup/rollup-linux-x64-gnu": "^4.68.9",
-    "@types/node": "^26.6.11",
+    "@nuxt/schema": "^4.7.1",
+    "@nuxt/test-utils": "^4.5.0",
+    "@rollup/rollup-linux-x64-gnu": "^4.71.1",
+    "@types/node": "^26.6.12",
     "changelogen": "^0.6.2",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
-    "nuxt": "^4.7.0",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "lint-staged": "^17.7.1",
+    "nuxt": "^4.7.1",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.5"
   },
   "lint-staged": {
     "src/**/*.{ts,vue}": [
@@ -91,7 +91,7 @@
       "oxfmt"
     ]
   },
-  "packageManager": "bun@1.4.2",
+  "packageManager": "bun@1.4.5",
   "trustedDependencies": [
     "@parcel/watcher",
     "esbuild",
