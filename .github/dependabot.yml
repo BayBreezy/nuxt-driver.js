@@ -14,6 +14,9 @@ updates:
     ignore:
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
+      # Has to stay on the same major as the Rollup that Nuxt installs.
+      - dependency-name: "@rollup/rollup-linux-x64-gnu"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
