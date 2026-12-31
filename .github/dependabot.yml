@@ -1,19 +1,22 @@
-# https://docs.github.com/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
+# https://docs.github.com/code-security/dependabot/working-with-dependabot/dependabot-options-reference
 
 version: 2
 updates:
-  - package-ecosystem: "npm"
+  - package-ecosystem: "bun"
     directories:
       - "/"
-      - "/playground"
+      - "/docs"
     schedule:
       interval: "weekly"
       day: "sunday"
       time: "06:00"
       timezone: "America/Jamaica"
+    ignore:
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
-  - package-ecosystem: "npm"
-    directory: "/docs"
+  - package-ecosystem: "github-actions"
+    directory: "/"
     schedule:
       interval: "weekly"
       day: "sunday"
